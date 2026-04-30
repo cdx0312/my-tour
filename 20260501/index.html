@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>五一自驾行程 | 北京→呼和浩特→二连浩特</title>
+    <title>五一自驾行程 | 北京→二连浩特→呼和浩特环线</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -16,11 +16,11 @@
         <div class="absolute inset-0 bg-gradient-to-b from-black/40 via-black/20 to-black/60"></div>
         <div class="absolute inset-0 flex flex-col items-center justify-center text-white text-center px-4">
             <h1 class="text-4xl md:text-6xl font-bold mb-4 drop-shadow-lg">五一自驾行程规划</h1>
-            <p class="text-xl md:text-2xl font-light mb-2 drop-shadow">北京 → 呼和浩特 → 二连浩特</p>
-            <p class="text-lg opacity-90">2026年5月1日 - 5月5日 · 5天4晚</p>
+            <p class="text-xl md:text-2xl font-light mb-2 drop-shadow">北京 → 二连浩特 → 呼和浩特 → 北京</p>
+            <p class="text-lg opacity-90">2026年5月1日 - 5月4日 · 4天3晚 · 顺时针环线</p>
             <div class="mt-6 flex gap-4 flex-wrap justify-center">
                 <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i class="fas fa-road mr-2"></i>总里程约1570公里</span>
-                <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i class="fas fa-money-bill mr-2"></i>过路费约489元</span>
+                <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i class="fas fa-money-bill mr-2"></i>过路费约491元</span>
                 <span class="bg-white/20 backdrop-blur-sm px-4 py-2 rounded-full text-sm"><i class="fas fa-clock mr-2"></i>总驾驶约18小时</span>
             </div>
         </div>
@@ -35,7 +35,6 @@
                 <button class="nav-tab" data-target="day2">Day2</button>
                 <button class="nav-tab" data-target="day3">Day3</button>
                 <button class="nav-tab" data-target="day4">Day4</button>
-                <button class="nav-tab" data-target="day5">Day5</button>
                 <button class="nav-tab" data-target="clothing">👕 穿衣</button>
                 <button class="nav-tab" data-target="tips">💡 贴士</button>
             </div>
@@ -47,52 +46,81 @@
         <section id="overview" class="section-content">
             <h2 class="text-3xl font-bold mb-6 text-center">行程总览</h2>
             
+            <!-- Route Highlight -->
+            <div class="bg-gradient-to-r from-blue-50 to-indigo-50 rounded-2xl p-6 mb-8 border border-blue-100">
+                <h3 class="text-lg font-bold text-blue-800 mb-3"><i class="fas fa-route mr-2"></i>环线设计亮点</h3>
+                <p class="text-gray-700 mb-3">本行程采用<strong>顺时针环线</strong>设计，第1天途中打卡大红山后直达二连浩特，第2天上午打卡如来神掌后深度游二连浩特，第4天晚上从呼和浩特返京（避开5月5日返程高峰），全程不走回头路！</p>
+                <div class="flex flex-wrap gap-2">
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">北京</span>
+                    <span class="text-gray-400">→</span>
+                    <span class="bg-amber-100 text-amber-700 px-3 py-1 rounded-full text-sm font-medium">大红山</span>
+                    <span class="text-gray-400">→</span>
+                    <span class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-medium">二连浩特</span>
+                    <span class="text-gray-400">→</span>
+                    <span class="bg-purple-100 text-purple-700 px-3 py-1 rounded-full text-sm font-medium">呼和浩特</span>
+                    <span class="text-gray-400">→</span>
+                    <span class="bg-blue-100 text-blue-700 px-3 py-1 rounded-full text-sm font-medium">北京</span>
+                </div>
+            </div>
+
             <!-- Route Summary Cards -->
-            <div class="grid md:grid-cols-3 gap-6 mb-8">
-                <div class="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-blue-500 hover:shadow-xl transition-shadow">
-                    <div class="flex items-center mb-3">
-                        <div class="w-10 h-10 bg-blue-100 rounded-full flex items-center justify-center mr-3">
-                            <i class="fas fa-car text-blue-500"></i>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
+                <div class="bg-white rounded-2xl shadow-lg p-5 border-l-4 border-blue-500 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-2">
+                            <i class="fas fa-car text-blue-500 text-sm"></i>
                         </div>
-                        <h3 class="font-bold text-lg">第一段</h3>
+                        <h3 class="font-bold">Day1 去程</h3>
                     </div>
-                    <p class="text-gray-600 mb-2">北京 → 呼和浩特</p>
-                    <div class="flex justify-between text-sm text-gray-500">
-                        <span><i class="fas fa-road mr-1"></i>506公里</span>
-                        <span><i class="fas fa-clock mr-1"></i>约5.7小时</span>
-                        <span><i class="fas fa-coins mr-1"></i>¥210</span>
+                    <p class="text-gray-600 text-sm mb-2">北京 → 大红山 → 二连浩特</p>
+                    <div class="text-xs text-gray-500 space-y-1">
+                        <p><i class="fas fa-road mr-1"></i>约700公里</p>
+                        <p><i class="fas fa-clock mr-1"></i>约8-9小时（含打卡）</p>
+                        <p><i class="fas fa-camera mr-1"></i>途中打卡大红山</p>
                     </div>
-                    <p class="text-xs text-gray-400 mt-2">途经：京藏高速、京新高速</p>
                 </div>
-                <div class="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-green-500 hover:shadow-xl transition-shadow">
-                    <div class="flex items-center mb-3">
-                        <div class="w-10 h-10 bg-green-100 rounded-full flex items-center justify-center mr-3">
-                            <i class="fas fa-car text-green-500"></i>
+                <div class="bg-white rounded-2xl shadow-lg p-5 border-l-4 border-green-500 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-2">
+                            <i class="fas fa-mountain text-green-500 text-sm"></i>
                         </div>
-                        <h3 class="font-bold text-lg">第二段</h3>
+                        <h3 class="font-bold">Day2 游览</h3>
                     </div>
-                    <p class="text-gray-600 mb-2">呼和浩特 → 二连浩特</p>
-                    <div class="flex justify-between text-sm text-gray-500">
-                        <span><i class="fas fa-road mr-1"></i>372公里</span>
-                        <span><i class="fas fa-clock mr-1"></i>约4.8小时</span>
-                        <span><i class="fas fa-coins mr-1"></i>¥15</span>
+                    <p class="text-gray-600 text-sm mb-2">如来神掌 & 二连浩特深度游</p>
+                    <div class="text-xs text-gray-500 space-y-1">
+                        <p><i class="fas fa-hand-paper mr-1"></i>如来神掌</p>
+                        <p><i class="fas fa-flag mr-1"></i>国门景区</p>
+                        <p><i class="fas fa-bone mr-1"></i>恐龙地质公园</p>
+                        <p><i class="fas fa-sun mr-1"></i>盐湖日落</p>
                     </div>
-                    <p class="text-xs text-gray-400 mt-2">途经：G209、赛苏线、G331</p>
                 </div>
-                <div class="bg-white rounded-2xl shadow-lg p-6 border-l-4 border-purple-500 hover:shadow-xl transition-shadow">
-                    <div class="flex items-center mb-3">
-                        <div class="w-10 h-10 bg-purple-100 rounded-full flex items-center justify-center mr-3">
-                            <i class="fas fa-car text-purple-500"></i>
+                <div class="bg-white rounded-2xl shadow-lg p-5 border-l-4 border-amber-500 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-amber-100 rounded-full flex items-center justify-center mr-2">
+                            <i class="fas fa-car text-amber-500 text-sm"></i>
                         </div>
-                        <h3 class="font-bold text-lg">返程</h3>
+                        <h3 class="font-bold">Day3 转场</h3>
                     </div>
-                    <p class="text-gray-600 mb-2">二连浩特 → 北京</p>
-                    <div class="flex justify-between text-sm text-gray-500">
-                        <span><i class="fas fa-road mr-1"></i>691公里</span>
-                        <span><i class="fas fa-clock mr-1"></i>约7.9小时</span>
-                        <span><i class="fas fa-coins mr-1"></i>¥264</span>
+                    <p class="text-gray-600 text-sm mb-2">二连浩特 → 呼和浩特</p>
+                    <div class="text-xs text-gray-500 space-y-1">
+                        <p><i class="fas fa-road mr-1"></i>372公里</p>
+                        <p><i class="fas fa-clock mr-1"></i>约4.8小时</p>
+                        <p><i class="fas fa-coins mr-1"></i>过路费¥15</p>
                     </div>
-                    <p class="text-xs text-gray-400 mt-2">途经：二广高速、京新高速、京藏高速</p>
+                </div>
+                <div class="bg-white rounded-2xl shadow-lg p-5 border-l-4 border-purple-500 hover:shadow-xl transition-shadow">
+                    <div class="flex items-center mb-2">
+                        <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-2">
+                            <i class="fas fa-home text-purple-500 text-sm"></i>
+                        </div>
+                        <h3 class="font-bold">Day4 返程</h3>
+                    </div>
+                    <p class="text-gray-600 text-sm mb-2">呼和浩特游 → 晚上返京</p>
+                    <div class="text-xs text-gray-500 space-y-1">
+                        <p><i class="fas fa-road mr-1"></i>506公里</p>
+                        <p><i class="fas fa-clock mr-1"></i>约5.7小时</p>
+                        <p><i class="fas fa-coins mr-1"></i>过路费¥210</p>
+                    </div>
                 </div>
             </div>
 
@@ -101,27 +129,7 @@
                 <h3 class="text-xl font-bold mb-4"><i class="fas fa-cloud-sun text-yellow-500 mr-2"></i>天气预报（五一期间）</h3>
                 <div class="grid md:grid-cols-2 gap-6">
                     <div>
-                        <h4 class="font-semibold mb-3 text-blue-700">🏙️ 呼和浩特</h4>
-                        <div class="grid grid-cols-2 gap-3">
-                            <div class="bg-white rounded-lg p-3 text-center shadow-sm">
-                                <p class="text-xs text-gray-500">5月1日</p>
-                                <p class="text-lg">☁️ 阴</p>
-                                <p class="text-sm font-medium">9°~22°C</p>
-                            </div>
-                            <div class="bg-white rounded-lg p-3 text-center shadow-sm">
-                                <p class="text-xs text-gray-500">5月2日</p>
-                                <p class="text-lg">⛅ 多云</p>
-                                <p class="text-sm font-medium">4°~19°C</p>
-                            </div>
-                            <div class="bg-white rounded-lg p-3 text-center shadow-sm">
-                                <p class="text-xs text-gray-500">5月3日</p>
-                                <p class="text-lg">☀️ 晴</p>
-                                <p class="text-sm font-medium">6°~22°C</p>
-                            </div>
-                        </div>
-                    </div>
-                    <div>
-                        <h4 class="font-semibold mb-3 text-green-700">🌵 二连浩特</h4>
+                        <h4 class="font-semibold mb-3 text-green-700">🌵 二连浩特（Day1-2）</h4>
                         <div class="grid grid-cols-2 gap-3">
                             <div class="bg-white rounded-lg p-3 text-center shadow-sm">
                                 <p class="text-xs text-gray-500">5月1日</p>
@@ -133,15 +141,53 @@
                                 <p class="text-lg">☀️ 晴</p>
                                 <p class="text-sm font-medium">3°~18°C</p>
                             </div>
+                        </div>
+                    </div>
+                    <div>
+                        <h4 class="font-semibold mb-3 text-blue-700">🏙️ 呼和浩特（Day3-4）</h4>
+                        <div class="grid grid-cols-2 gap-3">
                             <div class="bg-white rounded-lg p-3 text-center shadow-sm">
                                 <p class="text-xs text-gray-500">5月3日</p>
                                 <p class="text-lg">☀️ 晴</p>
-                                <p class="text-sm font-medium">4°~16°C</p>
+                                <p class="text-sm font-medium">6°~22°C</p>
+                            </div>
+                            <div class="bg-white rounded-lg p-3 text-center shadow-sm">
+                                <p class="text-xs text-gray-500">5月4日</p>
+                                <p class="text-lg">⛅ 多云</p>
+                                <p class="text-sm font-medium">8°~21°C</p>
                             </div>
                         </div>
                     </div>
                 </div>
-                <p class="text-sm text-gray-500 mt-4"><i class="fas fa-info-circle mr-1"></i>注意：5月1日晚呼和浩特有小雨，5月2-3日二连浩特风力较大（4-5级），请注意防风。</p>
+                <p class="text-sm text-gray-500 mt-4"><i class="fas fa-info-circle mr-1"></i>注意：二连浩特风力较大（4-5级），注意防风保暖。第4天晚上返京走夜路，注意行车安全。</p>
+            </div>
+
+            <!-- Strategy Highlight -->
+            <div class="bg-gradient-to-r from-green-50 to-emerald-50 rounded-2xl p-6 border border-green-100">
+                <h3 class="text-lg font-bold text-green-800 mb-3"><i class="fas fa-lightbulb mr-2"></i>行程策略</h3>
+                <div class="grid md:grid-cols-3 gap-4">
+                    <div class="flex items-start">
+                        <span class="text-2xl mr-3">🚗</span>
+                        <div>
+                            <p class="font-semibold text-sm">第4天晚返京</p>
+                            <p class="text-xs text-gray-600">避开5月5日返程大高峰，夜间高速车少路畅</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="text-2xl mr-3">🔄</span>
+                        <div>
+                            <p class="font-semibold text-sm">环线不回头</p>
+                            <p class="text-xs text-gray-600">北京→二连→呼市→北京，全程不走重复路</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start">
+                        <span class="text-2xl mr-3">⛰️</span>
+                        <div>
+                            <p class="font-semibold text-sm">景点全覆盖</p>
+                            <p class="text-xs text-gray-600">大红山、如来神掌、国门、恐龙公园一网打尽</p>
+                        </div>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -149,40 +195,246 @@
         <section id="day1" class="section-content hidden">
             <div class="day-header bg-gradient-to-r from-blue-500 to-blue-700">
                 <span class="day-badge">DAY 1</span>
-                <h2 class="text-2xl font-bold text-white">5月1日 · 北京 → 呼和浩特</h2>
-                <p class="text-blue-100">驾车506公里 · 约5.7小时 · 过路费¥210</p>
+                <h2 class="text-2xl font-bold text-white">5月1日 · 北京 → 大红山 → 二连浩特</h2>
+                <p class="text-blue-100">驾车约700公里 · 途中打卡大红山 · 傍晚抵达二连浩特</p>
             </div>
             
             <div class="timeline">
                 <div class="timeline-item">
                     <div class="timeline-dot bg-orange-400"></div>
                     <div class="timeline-content">
-                        <span class="time-badge">06:00</span>
+                        <span class="time-badge">05:30</span>
                         <h4 class="font-bold">早起出发</h4>
-                        <p class="text-gray-600">建议早起避开五一出城高峰，走六环转京藏高速。提前加满油，准备好零食和水。</p>
+                        <p class="text-gray-600">五一当天出城车多，建议凌晨5:30出发。走北五环→京藏高速→京新高速→二广高速方向。提前加满油，备好零食和水。</p>
+                        <div class="mt-2 bg-yellow-50 border border-yellow-200 rounded-lg p-3">
+                            <p class="text-sm text-yellow-700"><i class="fas fa-exclamation-triangle mr-1"></i><strong>重要：</strong>五一首日京藏高速八达岭段极易拥堵，建议走京新高速（延庆方向）绕行，可节省1-2小时。</p>
+                        </div>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot bg-blue-400"></div>
                     <div class="timeline-content">
-                        <span class="time-badge">09:00</span>
-                        <h4 class="font-bold">途经八达岭隧道</h4>
-                        <p class="text-gray-600">经过居庸关、八达岭隧道段，沿途可欣赏长城风光。注意隧道内限速。</p>
+                        <span class="time-badge">08:30</span>
+                        <h4 class="font-bold">途经张家口/乌兰察布</h4>
+                        <p class="text-gray-600">经过张家口后进入内蒙古境内，沿途风光逐渐从山地过渡到草原。建议在集宁服务区休息、加油，为后续前往大红山做准备。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-red-500"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">12:00</span>
+                        <h4 class="font-bold">🏔️ 打卡大红山</h4>
+                        <p class="text-gray-600">大红山位于四子王旗/苏尼特右旗交界处，正好在北京去二连浩特的途中。一片壮观的红色丹霞地貌，红色岩石在蓝天白云下格外震撼，是摄影爱好者的天堂。中午光线正好适合拍照。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 苏尼特右旗/四子王旗交界（纬度43.04°N）| 免费 | 建议停留1-1.5小时</p>
+                        <div class="mt-2 bg-red-50 border border-red-200 rounded-lg p-3">
+                            <p class="text-sm text-red-700"><i class="fas fa-exclamation-triangle mr-1"></i><strong>注意：</strong>大红山为野外景点，最后一段无铺装道路，建议SUV或底盘较高车辆。手机信号可能较弱，提前下载离线地图定位。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-green-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">13:30</span>
+                        <h4 class="font-bold">继续北上前往二连浩特</h4>
+                        <p class="text-gray-600">从大红山出发继续沿公路北上，进入戈壁草原过渡带，沿途风光从草原逐渐变为荒漠戈壁，景色壮阔。约2小时车程抵达二连浩特。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-teal-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">15:30</span>
+                        <h4 class="font-bold">抵达二连浩特 · 入住酒店</h4>
+                        <p class="text-gray-600">到达中国最大的陆路口岸城市——二连浩特。入住酒店休整，洗漱后出门觅食。</p>
+                        <div class="mt-3 bg-blue-50 rounded-lg p-4">
+                            <h5 class="font-semibold text-blue-700 mb-2"><i class="fas fa-hotel mr-1"></i>已预订住宿</h5>
+                            <div class="text-sm text-gray-600">
+                                <p>🏨 <strong>七曜酒店 火车站店</strong>（5月1日、2日连住两晚）</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-indigo-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">16:30</span>
+                        <h4 class="font-bold">🛒 中蒙边贸市场</h4>
+                        <p class="text-gray-600">逛中蒙边贸市场，购买蒙古国特色商品（纯羊绒制品、蒙古刀、皮靴、巧克力、伏特加等）。价格实惠，可以慢慢挑选。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-pink-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">18:30</span>
+                        <h4 class="font-bold">🍽️ 晚餐 — 边境美食</h4>
+                        <div class="bg-orange-50 rounded-lg p-4 mt-2">
+                            <p class="text-sm text-gray-600 mb-3">经过一天长途驾驶，好好犒劳自己！推荐以下餐厅：</p>
+                            <ul class="text-sm space-y-2 text-gray-600">
+                                <li>🔥 <strong>嗨羊火锅（二连店）</strong> — 新华大街丽日家园，铜锅涮羊肉，肉质鲜嫩，当地人气很旺</li>
+                                <li>🥩 <strong>小尾羊（友谊路店）</strong> — 友谊路腾飞小区，连锁品牌品质稳定，涮肉套餐丰富</li>
+                                <li>🍖 <strong>田洲城烤肉</strong> — 锡林街前进路，碳烤羊肉串、烤羊排，边境风味十足</li>
+                                <li>🍜 <strong>东梁羊杂馆（四子王分店）</strong> — 新华大街大红鼎小区，地道羊杂汤，暖胃首选</li>
+                            </ul>
+                            <p class="text-xs text-gray-500 mt-3"><i class="fas fa-info-circle mr-1"></i>推荐点：手扒肉、铜锅涮羊肉、蒙古奶茶、布里亚特包子</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-purple-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">20:00</span>
+                        <h4 class="font-bold">🦕 恐龙广场夜景</h4>
+                        <p class="text-gray-600">饭后散步到恐龙广场，欣赏恐龙雕塑灯光秀。二连浩特被称为"恐龙之乡"，夜晚的灯光将恐龙雕塑映照得栩栩如生，别有一番风味。早点休息，明天继续探索。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Day 2 -->
+        <section id="day2" class="section-content hidden">
+            <div class="day-header bg-gradient-to-r from-amber-500 to-orange-600">
+                <span class="day-badge">DAY 2</span>
+                <h2 class="text-2xl font-bold text-white">5月2日 · 如来神掌 & 二连浩特深度游</h2>
+                <p class="text-amber-100">如来神掌 · 国门打卡 · 恐龙地质公园 · 边境风情</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-orange-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">07:30</span>
+                        <h4 class="font-bold">早餐</h4>
+                        <p class="text-gray-600">品尝当地的蒙古早茶，配上包子和奶制品，为一天的游览补充能量。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-red-500"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">08:30</span>
+                        <h4 class="font-bold">🇨🇳 二连浩特国门景区</h4>
+                        <p class="text-gray-600">中国对蒙古国最大的陆路口岸国门，高21米，气势恢宏。可以远眺蒙古国扎门乌德市，感受边境的独特氛围。景区内还有界碑、中蒙铁路换轮库等。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 市区北部G208旁 | 门票：约50元 | 游览约1.5-2小时</p>
+                        <div class="mt-2 bg-red-50 border border-red-200 rounded-lg p-3">
+                            <p class="text-sm text-red-700"><i class="fas fa-id-card mr-1"></i><strong>注意：</strong>参观国门需携带身份证，外国人不可进入。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-purple-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">10:30</span>
+                        <h4 class="font-bold">🏛️ 二连浩特博物馆</h4>
+                        <p class="text-gray-600">了解二连浩特的历史变迁、口岸文化和恐龙化石发现史。馆内展品丰富，适合深入了解这座边境城市。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 新华大街 | 免费 | 游览约1小时</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot bg-green-400"></div>
                     <div class="timeline-content">
                         <span class="time-badge">12:00</span>
-                        <h4 class="font-bold">抵达呼和浩特</h4>
+                        <h4 class="font-bold">🍽️ 午餐</h4>
+                        <p class="text-gray-600">推荐尝试蒙古国风味餐厅，品尝石头烤肉（呼尔呼格）、蒙古馅饼、羊肉串等异域美食。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-amber-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">13:30</span>
+                        <h4 class="font-bold">✋ 打卡如来神掌（手掌印）</h4>
+                        <p class="text-gray-600">如来神掌位于二连浩特南侧约30公里的戈壁滩上，从市区驱车约30分钟即到。天然形成的巨大手掌形岩石地貌，因形似如来佛祖的手掌而得名，在茫茫戈壁中极具视觉冲击力。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 二连浩特南侧约30km | 免费 | 建议停留40分钟-1小时</p>
+                        <div class="mt-2 bg-amber-50 border border-amber-200 rounded-lg p-3">
+                            <p class="text-sm text-amber-700"><i class="fas fa-info-circle mr-1"></i><strong>Tips：</strong>导航搜索"二连浩特如来神掌"或询问当地人。戈壁风大，注意防风防晒。拍完照返回市区约30分钟。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-blue-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">15:00</span>
+                        <h4 class="font-bold">🦕 二连盆地白垩纪恐龙国家地质公园</h4>
+                        <p class="text-gray-600">亚洲最早发现恐龙化石的地区之一，园内有恐龙化石原地埋藏馆、恐龙科普馆等。可以看到真实的恐龙化石发掘现场，了解白垩纪时期的古生物世界。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 市区东北9公里处 | 门票：约50元 | 游览约2小时</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-yellow-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">17:00</span>
+                        <h4 class="font-bold">🏚️ 伊林驿站遗址</h4>
+                        <p class="text-gray-600">古代"茶叶之路"（万里茶道）上的重要驿站遗址，距恐龙地质公园很近，顺路即可到达。这里是清代中俄蒙贸易通道上的关键节点，可以了解古代边境贸易和驿站文化的历史。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 恐龙地质公园附近 | 免费 | 游览约30-40分钟</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-teal-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">18:30</span>
+                        <h4 class="font-bold">🌅 达布森淖尔盐湖日落</h4>
+                        <p class="text-gray-600">达布森淖尔湖（二连盐池）是二连浩特附近的天然盐湖，傍晚时分湖面如镜，倒映着金色的夕阳和晚霞，蓝天与湖水相连、黄昏与落日相拥，宛如"天空之镜"。是二连浩特看日落的最佳去处，光影绝美，非常适合拍照打卡。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 二连浩特市区附近 | 免费 | 建议日落前30分钟到达，停留约1小时</p>
+                        <div class="mt-2 bg-orange-50 border border-orange-200 rounded-lg p-3">
+                            <p class="text-sm text-orange-700"><i class="fas fa-camera mr-1"></i><strong>拍照Tips：</strong>盐湖水浅且平静，日落时分可拍出绝美的倒影和剪影效果。注意湖边地面可能湿滑，穿防水鞋为佳。5月初日落时间约19:30左右。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-indigo-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">19:30</span>
+                        <h4 class="font-bold">🍽️ 晚餐 — 告别二连</h4>
+                        <p class="text-gray-600">最后一晚在二连浩特，推荐品尝烤全羊或铜锅涮肉，为旅程画上美味的句号。明天前往呼和浩特，早点休息。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-pink-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">21:00</span>
+                        <h4 class="font-bold">🌌 戈壁星空（可选）</h4>
+                        <p class="text-gray-600">二连浩特光污染极少，天气好的话可以驱车到城外欣赏壮美的星空。5月初银河已经可见，是绝佳的观星地点。</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Day 3 -->
+        <section id="day3" class="section-content hidden">
+            <div class="day-header bg-gradient-to-r from-green-500 to-teal-600">
+                <span class="day-badge">DAY 3</span>
+                <h2 class="text-2xl font-bold text-white">5月3日 · 二连浩特 → 呼和浩特</h2>
+                <p class="text-green-100">驾车372公里 · 约4.8小时 · 过路费¥15</p>
+            </div>
+            
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-orange-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">08:00</span>
+                        <h4 class="font-bold">出发前往呼和浩特</h4>
+                        <p class="text-gray-600">沿G209国道南下，途经四子王旗草原地带。沿途风光壮美，草原公路笔直延伸至天际线。注意加满油再出发。</p>
+                        <div class="mt-2 bg-yellow-50 border border-yellow-200 rounded-lg p-3">
+                            <p class="text-sm text-yellow-700"><i class="fas fa-gas-pump mr-1"></i><strong>加油提醒：</strong>二连浩特到呼和浩特沿途加油站间距较大，出发前务必加满油箱。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-green-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">10:00</span>
+                        <h4 class="font-bold">途经四子王旗草原</h4>
+                        <p class="text-gray-600">这里是神舟飞船着陆场所在地，一望无际的草原令人心旷神怡。可以在路边停车拍照，感受草原的辽阔。5月初草原刚返青，嫩绿色的草地配上蓝天白云非常美。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-blue-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">12:30</span>
+                        <h4 class="font-bold">抵达呼和浩特 · 入住酒店</h4>
                         <p class="text-gray-600">到达呼和浩特市区，入住酒店休整。</p>
                         <div class="mt-3 bg-blue-50 rounded-lg p-4">
-                            <h5 class="font-semibold text-blue-700 mb-2"><i class="fas fa-hotel mr-1"></i>住宿推荐</h5>
-                            <ul class="text-sm space-y-1 text-gray-600">
-                                <li>• <strong>呼和浩特大召寺海亮广场希尔顿惠庭酒店</strong> — 中山西路，靠近大召寺景区</li>
-                                <li>• <strong>亚朵见野酒店（大召寺宽巷子店）</strong> — 大北街，文艺风格</li>
-                                <li>• <strong>华茂国际大酒店</strong> — 新华大街，交通便利</li>
-                            </ul>
+                            <h5 class="font-semibold text-blue-700 mb-2"><i class="fas fa-hotel mr-1"></i>已预订住宿</h5>
+                            <div class="text-sm text-gray-600">
+                                <p>🏨 <strong>维也纳酒店 兴安南路店</strong>（5月3日入住一晚）</p>
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -190,12 +442,12 @@
                     <div class="timeline-dot bg-red-400"></div>
                     <div class="timeline-content">
                         <span class="time-badge">13:00</span>
-                        <h4 class="font-bold">🍽️ 午餐 — 品尝呼市特色</h4>
+                        <h4 class="font-bold">🍽️ 午餐 — 呼市特色</h4>
                         <div class="bg-orange-50 rounded-lg p-4 mt-2">
                             <ul class="text-sm space-y-2 text-gray-600">
-                                <li>🥩 <strong>额尔敦蒙餐·手扒肉</strong>（民族特色旗舰店）— 正宗手扒肉、烤羊排</li>
+                                <li>🥩 <strong>额尔敦蒙餐·手扒肉</strong> — 正宗手扒肉、烤羊排</li>
                                 <li>🦆 <strong>茶油烤鸭总店</strong>（南茶坊老店）— 呼市特色茶油烤鸭</li>
-                                <li>🍜 推荐菜品：手扒肉、烤全羊、莜面、奶茶、奶皮子</li>
+                                <li>🍜 推荐菜品：手扒肉、莜面、奶茶、奶皮子</li>
                             </ul>
                         </div>
                     </div>
@@ -213,7 +465,7 @@
                     <div class="timeline-dot bg-yellow-400"></div>
                     <div class="timeline-content">
                         <span class="time-badge">16:00</span>
-                        <h4 class="font-bold">🛍️ 逛塞上老街（大召寺明清一条街）</h4>
+                        <h4 class="font-bold">🛍️ 塞上老街（大召寺明清一条街）</h4>
                         <p class="text-gray-600">紧邻大召寺的历史文化街区，明清建筑风格，可购买蒙古族特色手工艺品、品尝当地小吃。</p>
                     </div>
                 </div>
@@ -221,151 +473,16 @@
                     <div class="timeline-dot bg-indigo-400"></div>
                     <div class="timeline-content">
                         <span class="time-badge">18:00</span>
-                        <h4 class="font-bold">🍽️ 晚餐</h4>
-                        <p class="text-gray-600">推荐在大召附近品尝烧麦（呼市特色早茶文化的代表）、涮羊肉火锅。呼市的烧麦皮薄馅大，一两8个。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Day 2 -->
-        <section id="day2" class="section-content hidden">
-            <div class="day-header bg-gradient-to-r from-green-500 to-green-700">
-                <span class="day-badge">DAY 2</span>
-                <h2 class="text-2xl font-bold text-white">5月2日 · 呼和浩特深度游</h2>
-                <p class="text-green-100">市区游览 · 感受草原文化</p>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-orange-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">08:00</span>
-                        <h4 class="font-bold">🥟 早餐 — 呼市烧麦</h4>
-                        <p class="text-gray-600">呼和浩特的早茶文化独具特色，一定要去老字号吃一顿正宗的羊肉烧麦，配上砖茶，体验"早茶"文化。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-blue-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">09:30</span>
-                        <h4 class="font-bold">🏛️ 内蒙古博物院</h4>
-                        <p class="text-gray-600">国家一级博物馆，了解内蒙古的历史、文化和自然。重点看恐龙化石展厅和蒙古族民俗展。建议游览2-3小时。</p>
-                        <p class="text-sm text-gray-500 mt-1">📍 赛罕区新华东街76号 | 免费（需预约）</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-green-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">12:30</span>
-                        <h4 class="font-bold">🍽️ 午餐</h4>
-                        <p class="text-gray-600">推荐品尝蒙古锅茶、血肠、奶豆腐等特色美食。也可以尝试呼市的焙子（一种烤饼）。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-teal-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">14:00</span>
-                        <h4 class="font-bold">🌿 敕勒川国家草原自然公园</h4>
-                        <p class="text-gray-600">距市区约20公里，是离呼和浩特最近的天然草原。可以骑马、射箭、体验蒙古包。五月初草原刚返青，别有一番风味。</p>
-                        <p class="text-sm text-gray-500 mt-1">📍 新城区保合少镇 | 门票：免费</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-purple-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">17:00</span>
-                        <h4 class="font-bold">🐄 蒙牛工业旅游景区（可选）</h4>
-                        <p class="text-gray-600">参观蒙牛乳业生产线，了解乳制品生产过程，适合带孩子的家庭。需提前预约。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-red-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">19:00</span>
-                        <h4 class="font-bold">🍽️ 晚餐 — 告别呼市</h4>
-                        <p class="text-gray-600">推荐品尝正宗涮羊肉或烤全羊，为明天前往二连浩特储备能量。早点休息，明天路程较远。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Day 3 -->
-        <section id="day3" class="section-content hidden">
-            <div class="day-header bg-gradient-to-r from-amber-500 to-orange-600">
-                <span class="day-badge">DAY 3</span>
-                <h2 class="text-2xl font-bold text-white">5月3日 · 呼和浩特 → 二连浩特</h2>
-                <p class="text-amber-100">驾车372公里 · 约4.8小时 · 过路费¥15</p>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-orange-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">07:00</span>
-                        <h4 class="font-bold">早起出发</h4>
-                        <p class="text-gray-600">沿G209国道北上，途经四子王旗草原地带。沿途风光壮美，可适当停车拍照。注意加满油，沿途加油站较少。</p>
-                        <div class="mt-2 bg-yellow-50 border border-yellow-200 rounded-lg p-3">
-                            <p class="text-sm text-yellow-700"><i class="fas fa-exclamation-triangle mr-1"></i><strong>重要提醒：</strong>呼和浩特到二连浩特沿途加油站间距较大，建议出发前加满油，中途看到加油站及时补充。</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-green-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">09:30</span>
-                        <h4 class="font-bold">途经草原风光带</h4>
-                        <p class="text-gray-600">进入锡林郭勒草原地带，一望无际的草原公路，是绝佳的自驾体验路段。注意控制车速，防范横穿公路的牲畜。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-blue-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">12:00</span>
-                        <h4 class="font-bold">抵达二连浩特</h4>
-                        <p class="text-gray-600">到达中国最大的陆路口岸城市——二连浩特。入住酒店，稍作休整。</p>
-                        <div class="mt-3 bg-blue-50 rounded-lg p-4">
-                            <h5 class="font-semibold text-blue-700 mb-2"><i class="fas fa-hotel mr-1"></i>住宿推荐</h5>
-                            <ul class="text-sm space-y-1 text-gray-600">
-                                <li>• <strong>二连浩特锦疆假日酒店</strong> — 伊林大道，设施较新</li>
-                                <li>• <strong>锦颐优选酒店（市政府店）</strong> — 新华大街，位置便利</li>
-                                <li>• <strong>全季酒店（恐龙广场店）</strong> — 恐龙大街，靠近市中心</li>
-                            </ul>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-red-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">13:00</span>
-                        <h4 class="font-bold">🍽️ 午餐 — 边境美食</h4>
-                        <p class="text-gray-600">二连浩特融合了蒙古国和中国北方的饮食文化。推荐品尝蒙古包子（布里亚特包子）、手扒肉、蒙古奶茶，以及边境特色的俄蒙风味餐。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-purple-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">14:30</span>
-                        <h4 class="font-bold">🦕 二连盆地白垩纪恐龙国家地质公园</h4>
-                        <p class="text-gray-600">亚洲最早发现恐龙化石的地区之一，园内有恐龙化石原地埋藏馆、恐龙科普馆等。可以看到真实的恐龙化石发掘现场。</p>
-                        <p class="text-sm text-gray-500 mt-1">📍 市区东北9公里处 | 门票：约50元</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-indigo-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">17:00</span>
-                        <h4 class="font-bold">🏛️ 二连浩特博物馆</h4>
-                        <p class="text-gray-600">了解二连浩特的历史变迁、口岸文化和恐龙化石发现史。馆内展品丰富，适合深入了解这座边境城市。</p>
-                        <p class="text-sm text-gray-500 mt-1">📍 新华大街 | 免费</p>
+                        <h4 class="font-bold">🍽️ 晚餐 — 呼市烧麦 & 涮羊肉</h4>
+                        <p class="text-gray-600">呼和浩特的烧麦是必吃美食，皮薄馅大，一两8个。配上涮羊肉火锅，感受草原城市的美食文化。推荐老字号"德顺源"或"麦香村"。</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot bg-pink-400"></div>
                     <div class="timeline-content">
-                        <span class="time-badge">19:00</span>
-                        <h4 class="font-bold">🍽️ 晚餐 & 夜游</h4>
-                        <p class="text-gray-600">晚餐后可以逛逛二连浩特的中蒙边贸市场，购买蒙古国特色商品（皮具、巧克力、伏特加等）。夜晚的恐龙广场灯光秀也值得一看。</p>
+                        <span class="time-badge">20:00</span>
+                        <h4 class="font-bold">🌃 夜游呼市</h4>
+                        <p class="text-gray-600">饭后可以逛逛中山路步行街或大召寺夜景，感受呼市的夜生活。早点休息，明天还有半天游览时间。</p>
                     </div>
                 </div>
             </div>
@@ -373,10 +490,10 @@
 
         <!-- Day 4 -->
         <section id="day4" class="section-content hidden">
-            <div class="day-header bg-gradient-to-r from-red-500 to-pink-600">
+            <div class="day-header bg-gradient-to-r from-purple-500 to-indigo-700">
                 <span class="day-badge">DAY 4</span>
-                <h2 class="text-2xl font-bold text-white">5月4日 · 二连浩特深度游</h2>
-                <p class="text-red-100">国门打卡 · 边境风情</p>
+                <h2 class="text-2xl font-bold text-white">5月4日 · 呼和浩特游览 → 晚上返京</h2>
+                <p class="text-purple-100">白天游览 · 傍晚出发 · 驾车506公里 · 约5.7小时</p>
             </div>
             
             <div class="timeline">
@@ -384,107 +501,72 @@
                     <div class="timeline-dot bg-orange-400"></div>
                     <div class="timeline-content">
                         <span class="time-badge">08:00</span>
-                        <h4 class="font-bold">早餐</h4>
-                        <p class="text-gray-600">品尝当地的蒙古早茶，配上包子和奶制品，为一天的游览补充能量。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-red-500"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">09:00</span>
-                        <h4 class="font-bold">🇨🇳 二连浩特国门景区</h4>
-                        <p class="text-gray-600">中国对蒙古国最大的陆路口岸国门，高21米，气势恢宏。可以远眺蒙古国扎门乌德市，感受边境的独特氛围。景区内还有界碑、中蒙铁路换轮库等。</p>
-                        <p class="text-sm text-gray-500 mt-1">📍 G208旁（市区北部）| 门票：约50元</p>
-                        <div class="mt-2 bg-red-50 border border-red-200 rounded-lg p-3">
-                            <p class="text-sm text-red-700"><i class="fas fa-id-card mr-1"></i><strong>注意：</strong>参观国门需携带身份证，外国人不可进入。建议上午前往，光线好适合拍照。</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-yellow-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">11:30</span>
-                        <h4 class="font-bold">🛒 中蒙边贸市场购物</h4>
-                        <p class="text-gray-600">二连浩特是著名的边贸城市，可以购买蒙古国进口商品：纯羊绒制品、蒙古刀、皮靴、巧克力、伏特加等，价格实惠。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-green-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">12:30</span>
-                        <h4 class="font-bold">🍽️ 午餐</h4>
-                        <p class="text-gray-600">推荐尝试蒙古国风味餐厅，品尝石头烤肉（呼尔呼格）、蒙古馅饼等异域美食。</p>
+                        <h4 class="font-bold">🥟 早餐 — 呼市烧麦早茶</h4>
+                        <p class="text-gray-600">呼和浩特的早茶文化独具特色，一定要去老字号吃一顿正宗的羊肉烧麦，配上砖茶。推荐"德顺源"或"老绥元"，体验地道的"早茶"文化。</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot bg-blue-400"></div>
                     <div class="timeline-content">
-                        <span class="time-badge">14:00</span>
-                        <h4 class="font-bold">🦖 恐龙故里 & 伊林驿站遗址</h4>
-                        <p class="text-gray-600">参观恐龙化石发掘现场，了解白垩纪时期的古生物世界。伊林驿站是古代茶叶之路的重要驿站遗址。</p>
+                        <span class="time-badge">09:30</span>
+                        <h4 class="font-bold">🏛️ 内蒙古博物院</h4>
+                        <p class="text-gray-600">国家一级博物馆，了解内蒙古的历史、文化和自然。重点看恐龙化石展厅和蒙古族民俗展。建议游览2小时。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 赛罕区新华东街76号 | 免费（需预约）</p>
                     </div>
                 </div>
                 <div class="timeline-item">
-                    <div class="timeline-dot bg-purple-400"></div>
+                    <div class="timeline-dot bg-green-400"></div>
                     <div class="timeline-content">
-                        <span class="time-badge">16:00</span>
-                        <h4 class="font-bold">🌅 戈壁日落</h4>
-                        <p class="text-gray-600">二连浩特地处戈壁边缘，傍晚时分可以驱车到城外欣赏壮美的戈壁日落，拍摄绝美的光影大片。</p>
+                        <span class="time-badge">11:30</span>
+                        <h4 class="font-bold">🌿 敕勒川国家草原自然公园</h4>
+                        <p class="text-gray-600">距市区约20公里，是离呼和浩特最近的天然草原。可以骑马、射箭、体验蒙古包。五月初草原刚返青，别有一番风味。游览约1.5小时。</p>
+                        <p class="text-sm text-gray-500 mt-1">📍 新城区保合少镇 | 免费</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-red-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">13:30</span>
+                        <h4 class="font-bold">🍽️ 午餐 — 告别呼市</h4>
+                        <p class="text-gray-600">最后一顿呼市美食，推荐品尝正宗涮羊肉或莜面大餐。吃饱喝足为晚上返程储备能量。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-teal-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">15:00</span>
+                        <h4 class="font-bold">🐄 蒙牛工业旅游景区（可选）</h4>
+                        <p class="text-gray-600">参观蒙牛乳业生产线，了解乳制品生产过程。需提前预约，游览约1小时。如果不去可以在市区自由活动、购买伴手礼。</p>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-purple-500"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">17:00</span>
+                        <h4 class="font-bold">🚗 出发返京</h4>
+                        <p class="text-gray-600">傍晚17:00出发返京，走京藏高速。此时大部分游客还在景区或准备第二天返程，高速路况良好。预计22:30-23:00到达北京。</p>
+                        <div class="mt-2 bg-green-50 border border-green-200 rounded-lg p-3">
+                            <p class="text-sm text-green-700"><i class="fas fa-check-circle mr-1"></i><strong>返程优势：</strong>5月4日晚返京，完美避开5月5日（假期最后一天）的返程大高峰！夜间高速车少路畅，比白天快1-2小时。</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="timeline-item">
+                    <div class="timeline-dot bg-blue-400"></div>
+                    <div class="timeline-content">
+                        <span class="time-badge">19:30</span>
+                        <h4 class="font-bold">途经集宁/张家口</h4>
+                        <p class="text-gray-600">在服务区休息加油，补充咖啡或红牛提神。建议两人轮换驾驶，确保安全。</p>
                     </div>
                 </div>
                 <div class="timeline-item">
                     <div class="timeline-dot bg-indigo-400"></div>
                     <div class="timeline-content">
-                        <span class="time-badge">19:00</span>
-                        <h4 class="font-bold">🍽️ 晚餐 — 告别二连</h4>
-                        <p class="text-gray-600">最后一晚在二连浩特，推荐品尝当地的铜锅涮肉或烤全羊，为旅程画上美味的句号。早点休息，明天返程路途较远。</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Day 5 -->
-        <section id="day5" class="section-content hidden">
-            <div class="day-header bg-gradient-to-r from-indigo-500 to-purple-700">
-                <span class="day-badge">DAY 5</span>
-                <h2 class="text-2xl font-bold text-white">5月5日 · 二连浩特 → 北京</h2>
-                <p class="text-indigo-100">驾车691公里 · 约7.9小时 · 过路费¥264</p>
-            </div>
-            
-            <div class="timeline">
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-orange-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">06:00</span>
-                        <h4 class="font-bold">早起返程</h4>
-                        <p class="text-gray-600">返程路途较远（约8小时），建议早起出发。走二广高速转京新高速再转京藏高速回京。</p>
-                        <div class="mt-2 bg-yellow-50 border border-yellow-200 rounded-lg p-3">
-                            <p class="text-sm text-yellow-700"><i class="fas fa-exclamation-triangle mr-1"></i><strong>返程提醒：</strong>五一假期最后一天返程车流量大，尤其是京藏高速居庸关段容易拥堵，建议尽早出发或选择京新高速绕行。</p>
-                        </div>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-green-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">09:00</span>
-                        <h4 class="font-bold">途经集宁（乌兰察布）</h4>
-                        <p class="text-gray-600">可在集宁服务区休息、加油。如果时间充裕，乌兰察布的岱海也是不错的休息点。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-blue-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">12:00</span>
-                        <h4 class="font-bold">🍽️ 午餐</h4>
-                        <p class="text-gray-600">建议在张家口或怀来服务区用餐休息，补充体力后继续赶路。</p>
-                    </div>
-                </div>
-                <div class="timeline-item">
-                    <div class="timeline-dot bg-purple-400"></div>
-                    <div class="timeline-content">
-                        <span class="time-badge">14:00-15:00</span>
+                        <span class="time-badge">22:30-23:00</span>
                         <h4 class="font-bold">🏠 抵达北京</h4>
-                        <p class="text-gray-600">顺利返回北京，结束愉快的五一自驾之旅！建议走北五环或东五环回家，避开市区拥堵路段。</p>
+                        <p class="text-gray-600">顺利返回北京！5月5日可以在家休息一天，调整状态后上班，完美！</p>
+                        <div class="mt-2 bg-blue-50 border border-blue-200 rounded-lg p-3">
+                            <p class="text-sm text-blue-700"><i class="fas fa-moon mr-1"></i><strong>夜间驾驶提醒：</strong>注意防疲劳驾驶，每2小时休息15分钟。经过八达岭隧道段注意限速。建议走京新高速避开居庸关段。</p>
+                        </div>
                     </div>
                 </div>
             </div>
@@ -537,7 +619,8 @@
                     <li>• 内蒙古紫外线强烈，即使阴天也要做好防晒</li>
                     <li>• 二连浩特地处戈壁边缘，风沙较大，建议携带防风面巾和护目镜</li>
                     <li>• 昼夜温差可达15°C以上，务必带足保暖衣物</li>
-                    <li>• 建议穿着舒适的运动鞋或户外鞋，方便长时间行走</li>
+                    <li>• 大红山和如来神掌为户外野景，穿着舒适的户外鞋</li>
+                    <li>• 第4天晚上返京开夜车，车内备一件厚外套防寒</li>
                 </ul>
             </div>
         </section>
@@ -553,16 +636,18 @@
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>确保玻璃水充足（防风沙）</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>携带拖车绑带、搭电线等应急工具</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>下载离线地图（部分路段信号弱）</li>
-                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>准备ETC卡，节省过路费时间</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>准备ETC卡，五一高速免费但ETC通道更快</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>建议SUV或底盘较高车辆（大红山路况一般）</li>
                     </ul>
                 </div>
                 <div class="bg-white rounded-2xl shadow-lg p-6">
                     <h3 class="text-lg font-bold mb-4 text-red-700"><i class="fas fa-gas-pump mr-2"></i>加油策略</h3>
                     <ul class="space-y-2 text-gray-600 text-sm">
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>出发前加满油箱</li>
-                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>呼和浩特到二连浩特段加油站间距大，油量低于半箱就加</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>集宁服务区必须加油（去程关键补给点）</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>二连浩特到呼和浩特段加油站间距大，油量低于半箱就加</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>优先选择中石油/中石化加油站</li>
-                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>二连浩特市区加油站充足，返程前加满</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>返程前在呼和浩特加满油</li>
                     </ul>
                 </div>
                 <div class="bg-white rounded-2xl shadow-lg p-6">
@@ -571,8 +656,9 @@
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>草原公路注意防范横穿的牛羊</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>长途驾驶每2小时休息一次</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>大风天气降低车速，注意侧风</li>
-                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>夜间尽量不要在草原公路行驶</li>
-                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>国门景区附近为边境管理区，遵守相关规定</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>第4天夜间返京注意防疲劳驾驶</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>国门景区附近为边境管理区，遵守规定</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>大红山/如来神掌为野外景点，注意安全</li>
                     </ul>
                 </div>
                 <div class="bg-white rounded-2xl shadow-lg p-6">
@@ -580,7 +666,7 @@
                     <ul class="space-y-2 text-gray-600 text-sm">
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>身份证（国门景区必需）</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>现金（部分偏远地区信号差）</li>
-                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>保温杯、零食、矿泉水</li>
+                        <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>保温杯、零食、矿泉水、咖啡/红牛</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>充电宝、车载充电器</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>常用药品（感冒药、肠胃药、创可贴）</li>
                         <li class="flex items-start"><i class="fas fa-check-circle text-green-500 mr-2 mt-0.5"></i>防晒霜、润唇膏、保湿面霜</li>
@@ -593,23 +679,27 @@
                 <h3 class="text-xl font-bold mb-4 text-center"><i class="fas fa-calculator mr-2 text-green-600"></i>预算估算（2人出行）</h3>
                 <div class="grid md:grid-cols-4 gap-4">
                     <div class="text-center p-4 bg-blue-50 rounded-xl">
-                        <p class="text-2xl font-bold text-blue-600">¥489</p>
+                        <p class="text-2xl font-bold text-blue-600">¥491</p>
                         <p class="text-sm text-gray-500">过路费</p>
+                        <p class="text-xs text-gray-400">（五一高速免费则为¥0）</p>
                     </div>
                     <div class="text-center p-4 bg-green-50 rounded-xl">
                         <p class="text-2xl font-bold text-green-600">¥800~1000</p>
                         <p class="text-sm text-gray-500">油费（约1570km）</p>
                     </div>
                     <div class="text-center p-4 bg-purple-50 rounded-xl">
-                        <p class="text-2xl font-bold text-purple-600">¥1200~2000</p>
-                        <p class="text-sm text-gray-500">住宿（4晚）</p>
+                        <p class="text-2xl font-bold text-purple-600">¥900~1500</p>
+                        <p class="text-sm text-gray-500">住宿（3晚）</p>
                     </div>
                     <div class="text-center p-4 bg-orange-50 rounded-xl">
-                        <p class="text-2xl font-bold text-orange-600">¥1000~1500</p>
+                        <p class="text-2xl font-bold text-orange-600">¥800~1200</p>
                         <p class="text-sm text-gray-500">餐饮+门票+购物</p>
                     </div>
                 </div>
-                <p class="text-center text-gray-500 text-sm mt-4">💰 总预算约：<strong class="text-lg text-gray-800">¥3500~5000</strong>（2人）</p>
+                <div class="mt-4 bg-green-50 border border-green-200 rounded-xl p-4">
+                    <p class="text-center text-gray-700 text-sm">💰 总预算约：<strong class="text-lg text-gray-800">¥2500~3700</strong>（2人）</p>
+                    <p class="text-center text-xs text-green-600 mt-1">✅ 五一期间高速免费（5月1日0:00 - 5月5日24:00），过路费¥491全省！</p>
+                </div>
             </div>
         </section>
     </main>
@@ -619,6 +709,7 @@
         <div class="max-w-6xl mx-auto px-4 text-center">
             <p class="mb-2">🚗 祝您五一自驾旅途愉快！一路平安！</p>
             <p class="text-sm text-gray-500">行程数据基于实时路线规划和天气预报，实际情况可能有所变化，请以出行当天为准。</p>
+            <p class="mt-4">由 <a href="https://with.woa.com/" style="color: #8A2BE2;" target="_blank">With</a> 通过自然语言生成</p>
         </div>
     </footer>
 
